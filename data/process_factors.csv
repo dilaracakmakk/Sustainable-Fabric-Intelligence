@@ -1,0 +1,4 @@
+process,co2_multiplier,water_multiplier,microplastic_adjust
+raw,1.00,1.00,0
+dyed,1.20,1.30,5
+finished,1.35,1.50,10
